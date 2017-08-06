@@ -13,6 +13,12 @@ or if installed with pip:
 smbedit directory/my_blueprint -m 679 -o directory/new_blueprint
 ```
 
+or if an [[executable|Create-Executable]] was made:
+
+```
+smbedit.exe directory/my_blueprint -m 679 -o directory/new_blueprint
+```
+
 ## Smooth edges:
 Make sure that the hull has no holes, or the inside will be miss-interpreted as outside.
 
