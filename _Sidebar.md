@@ -1,3 +1,4 @@
+* [[Home|Home]]  
 * [[Installation|Installation]]  
 	* [[Python|Installation#python]]
 	* [[SMBEdit-GUI|Installation#smbedit-gui-using-pip]]
