@@ -18,7 +18,7 @@ The script has to be called with:
 python ./smbedit.py -h
 ```
 
-## SMBEdit with GUI using [pip](https://pip.pypa.io/en/stable/installing/)
+## SMBEdit GUI using [pip](https://pip.pypa.io/en/stable/installing/)
 
 The graphical user interface version of SMBEdit has a few more features, but also requires more packages to install.  
 The best way is to use [pip](https://pip.pypa.io/en/stable/installing/) to install SMBEdit directly from source.  
