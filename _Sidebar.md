@@ -1,5 +1,5 @@
 * [[Installation|Installation]]  
-	* [[Python|Installation#Python]]
+	* [[Python|Installation#python]]
 	* [[SMBEdit-GUI|Installation#smbedit-gui-using-pip]]
 * [[Usage|Command-prompt-usage]]  
 * [[Examples|Examples]]  
