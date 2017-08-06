@@ -3,4 +3,5 @@
 	* [[Python|Installation#python]]
 	* [[SMBEdit-GUI|Installation#smbedit-gui-using-pip]]
 * [[Usage|Command-prompt-usage]]  
+* [[Create Executable|Create-Executable]]  
 * [[Examples|Examples]]  
