@@ -1,3 +1,5 @@
+A [command prompt](https://www.lifewire.com/how-to-open-command-prompt-2618089) is required for the following examples.
+
 ## Shipyard core anchor
 If you have problems finding the core anchor of your huge shipyard, why not moving the station indicator directly on top of it? The id of the shipyard core anchor is 679.
 
