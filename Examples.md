@@ -7,7 +7,7 @@ With the python script:
 python smbedit.py directory/my_blueprint -m 679 -o directory/new_blueprint
 ```
 
-or if installed with pip:
+or if installed with [[pip|Installation#smbedit-gui-using-pip]]:
 
 ```
 smbedit directory/my_blueprint -m 679 -o directory/new_blueprint
