@@ -6,8 +6,15 @@ SMBEdit called from command prompt is compatible with both python2.7 and python3
 The graphical user interface of SMBEdit requires python3.6 and several extra pip packages.  
 Using the GUI allows the import of 3D models from .stl and .obj files, if triangular facets are used.  
 
+Installation instructions can be found at:  
+https://github.com/p-hofmann/SMBEdit/wiki/Installation  
+
+A manual for command prompt usage and examples can be found there:  
+https://github.com/p-hofmann/SMBEdit/wiki/Command-prompt-usage  
+https://github.com/p-hofmann/SMBEdit/wiki/Examples  
+
 # Restrictions
-This editor works with StarMade blueprints from v0.199.253 to v0.199.435.  
+This editor works with StarMade blueprints from v0.199.253 to v0.199.651.  
 Older blueprint versions, smd2 and some old smd3, are not guaranteed to work.  
 It is recommended to use the StarMade client to update a blueprint before using with SMBEdit.  
 But if you notice that the StarMade client fails to load some turret heads from some smd2 blueprints, 
