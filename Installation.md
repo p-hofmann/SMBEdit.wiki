@@ -1,4 +1,3 @@
-# Installation
 ## Python
 Unix users have python by default.  
 Windows users have to install one of those:
