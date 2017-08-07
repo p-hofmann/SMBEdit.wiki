@@ -61,6 +61,7 @@ pip3 install numpy
 pip3 install "git+https://github.com/p-hofmann/MeshReader.git"
 pip3 install "git+https://github.com/p-hofmann/PyVoxelizer.git"
 pip3 install pyqt5
+pip3 install "git+https://github.com/p-hofmann/SMBEdit.git"
 ```
 
 If the Ubuntu installation of [PyQt5](https://www.riverbankcomputing.com/software/pyqt/download5) fails, try:
