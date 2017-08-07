@@ -37,6 +37,7 @@ sudo apt-get install git
 https://git-scm.com/download/
 
 ### Install using [pip](https://pip.pypa.io/en/stable/installing/)
+There is no need to download the source code, pip will do it all for you.
 
 Open a [command prompt](https://www.lifewire.com/how-to-open-command-prompt-2618089) and type:
 
@@ -52,6 +53,7 @@ smbedit -h
 ```
 
 ### SMBEdit GUI
+There is no need to download the source code, pip will do it all for you.
 
 Using [pip](https://pip.pypa.io/en/stable/installing/) is required as is python3.6.  
 Open a [command prompt](https://www.lifewire.com/how-to-open-command-prompt-2618089) and type:  
