@@ -189,8 +189,9 @@ This is done before auto shaping and can be combined with it.
 
 Use either one argument or all at once and hull/armor blocks will be replaced automatically.  
 Only  shaped hull/armor blocks will be changed.  
-__Important__: Only the outer cube shaped hull/armor blocks of ship hull will be affected.  
-__Important__: The 'inside' of the entity must be closed off from the 'outside' to work right.
-Note: The algorithm does not move diagonally.  
-__Important__: The entity must be a single connected entity, the algorithm looks for only one.
- (docked entities do not matter)
+__Important__: 
+ * Only the outer cube shaped hull/armor blocks of ship hull will be affected.  
+ * The 'inside' of the entity must be closed off from the 'outside' to work right. Plug all holes in the hull!  
+    Note: The algorithm does not move diagonally.  
+ * The entity must be a single connected entity, the algorithm looks for only one.
+ * Docked entities do not count as 'plug' in a hole in the hull.
