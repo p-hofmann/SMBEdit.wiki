@@ -2,7 +2,7 @@
 Unix users have python by default.  
 Windows users have to install:
 
-* python3.6 https://www.python.org/downloads/release/python-362/ (recommended)
+* python3.6 https://www.python.org/downloads/release/python-362/
 
 ## SMBEdit
 
