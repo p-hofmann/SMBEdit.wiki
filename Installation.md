@@ -1,8 +1,7 @@
 ## Python
 Unix users have python by default.  
-Windows users have to install one of those:
+Windows users have to install:
 
-* python2.7 https://www.python.org/download/releases/2.7/
 * python3.6 https://www.python.org/downloads/release/python-362/ (recommended)
 
 ## SMBEdit
