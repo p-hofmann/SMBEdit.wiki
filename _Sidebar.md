@@ -2,6 +2,7 @@
 * [[Installation|Installation]]  
 	* [[Python|Installation#python]]
 	* [[SMBEdit-GUI|Installation#smbedit-gui-using-pip]]
+* [[Upgrade|Upgrade-to-new-version]]  
 * [[Usage|Command-prompt-usage]]  
 * [[Create Executable|Create-Executable]]  
 * [[Examples|Examples]]  
