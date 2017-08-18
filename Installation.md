@@ -58,11 +58,11 @@ Using [pip](https://pip.pypa.io/en/stable/installing/) is required as is python3
 Open a [command prompt](https://www.lifewire.com/how-to-open-command-prompt-2618089) and type:  
 
 ```
-pip3 install numpy
-pip3 install "git+https://github.com/p-hofmann/MeshReader.git"
-pip3 install "git+https://github.com/p-hofmann/PyVoxelizer.git"
-pip3 install pyqt5
-pip3 install "git+https://github.com/p-hofmann/SMBEdit.git"
+pip3.6 install numpy
+pip3.6 install "git+https://github.com/p-hofmann/MeshReader.git"
+pip3.6 install "git+https://github.com/p-hofmann/PyVoxelizer.git"
+pip3.6 install pyqt5
+pip3.6 install "git+https://github.com/p-hofmann/SMBEdit.git"
 ```
 
 If the Ubuntu installation of [PyQt5](https://www.riverbankcomputing.com/software/pyqt/download5) fails, try:
